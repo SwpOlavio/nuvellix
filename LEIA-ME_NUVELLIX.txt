@@ -1,0 +1,25 @@
+NUVELLIX - Loja e pagina de vendas (versao revisada 1.3)
+
+Conteudo incluido:
+- index.html: pagina principal da Nuvellix
+- metodo-gluteos/index.html: pagina do primeiro produto
+- Imagens, CSS e JavaScript locais, sem links absolutos internos
+
+COMO TESTAR
+1. Descompacte o ZIP.
+2. Abra index.html.
+3. Clique em Conhecer o Metodo.
+4. Volte a loja pela marca Nuvellix na pagina do produto.
+
+COMO PUBLICAR NO NETLIFY
+1. Abra o projeto EXISTENTE no Netlify.
+2. Envie a pasta descompactada em Deploys.
+3. Confirme que index.html esta diretamente na raiz da pasta enviada.
+4. Acesse / e /metodo-gluteos/ para testar.
+
+ATENCAO
+- Os botoes de compra ainda NAO abrem checkout, pois config.js nao tem URL.
+- Paginas de politicas sao modelos e precisam ser finalizadas.
+- O site esta configurado com noindex ate ficar pronto para vendas.
+- Ao publicar dominio em subpasta, estes caminhos relativos funcionam melhor
+  em testes locais; para subpasta em dominio diferente, revise navegacao.

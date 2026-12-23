@@ -1,0 +1,30 @@
+SITE DE VENDAS | MÉTODO GLÚTEOS
+
+ARQUIVOS
+index.html: página principal
+styles.css: layout e responsividade
+script.js: interações e botão de compra
+config.js: configuração do checkout e e-mail
+termos.html e politica-de-privacidade.html: MODELOS PENDENTES de finalização jurídica e identificação da empresa
+assets/: capas reais dos seus PDFs e imagens ilustrativas produzidas para o material
+
+COMO TESTAR
+Abra index.html no navegador. Você também pode executar na pasta: python -m http.server 8000
+Acesse http://localhost:8000
+
+PARA ATIVAR A VENDA (SOMENTE DEPOIS DE REVISÃO TÉCNICA E CONFIGURAÇÃO LEGAL)
+1. Faça revisão do programa por profissional habilitado e das orientações nutricionais.
+2. Cadastre os PDFs na plataforma e valide o fluxo de entrega.
+3. No arquivo config.js, preencha checkoutUrl com o link HTTPS REAL fornecido pelo checkout.
+4. Configure contactEmail com e-mail comercial real.
+5. Complete os documentos de termos e privacidade com dados corretos e revisão jurídica.
+6. Adicione um domínio próprio, SSL/HTTPS e, se necessário, analytics com política de privacidade adequada.
+7. Teste em dispositivos móveis, inclusive o fluxo de pagamento, antes de anunciar.
+
+IMPORTANTE
+Não há avaliações inventadas, contagem falsa de compras, transformação corporal garantida ou botão que finge vender. Sem checkoutUrl, o botão apresenta aviso de indisponibilidade.
+Fontes DM Sans e Manrope são carregadas pelo Google Fonts; em modo offline o sistema usa fontes de fallback.
+
+VERSÃO 1.2
+Adicionada galeria de amostras reais dos três PDFs e janela de ampliação acessível.
+O site está com noindex para impedir indexação de rascunho; remova somente ao publicar a versão aprovada.
